@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanmoy Dey - Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Tanmoy.Dev</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-btn">Toggle Theme</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <article class="about-content">
+                <h1>Hi, I'm Tanmoy Dey</h1>
+                <p>A Computer Science and Engineering student at JIS College of Engineering (Roll: 123231203175). I am passionate about coding, technology, and building innovative solutions.</p>
+                <button id="interactive-btn">Hover Over Me!</button>
+            </article>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Work</h2>
+            <div class="grid-container">
+                <article class="card">
+                    <h3>YouTube RAG Q&A Bot</h3>
+                    <p>An AI-powered application that retrieves context and answers questions directly from YouTube video content.</p>
+                </article>
+                <article class="card">
+                    <h3>Gen AI Chatbot</h3>
+                    <p>A simple, highly-responsive conversational chatbot built using modern generative AI techniques.</p>
+                </article>
+                <article class="card">
+                    <h3>Smart Sanitization System</h3>
+                    <p>An IoT-based design featuring automated sanitization for public spaces and Arduino-driven water level detection.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Let's Connect</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" placeholder="Enter your email">
+                </div>
+                <p id="form-message"></p>
+                <button type="submit" id="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tanmoy Dey. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
